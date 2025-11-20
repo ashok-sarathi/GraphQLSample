@@ -1,0 +1,13 @@
+POST http://localhost:5131/graphql
+Content-Type: application/json
+
+{
+  "query": "query { contacts(order: { phone: ASC }) { id name email phone } }"
+}
+
+###
+
+GET http://localhost:5131/getdata
+Content-Type: application/json
+
+###
