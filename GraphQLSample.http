@@ -11,3 +11,30 @@ GET http://localhost:5131/getdata
 Content-Type: application/json
 
 ###
+
+POST http://localhost:5131/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { addContact(contact: { id: 40, name: \"DD dd\", email: \"dada@dada.com\", phone: \"546\", isActive: true }) { id } }"
+}
+
+###
+
+POST http://localhost:5131/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { deactivateContact(contactId: 40) { id isActive } }"
+}
+
+###
+
+POST http://localhost:5131/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { deleteContact(contactId: 40) }"
+}
+
+###

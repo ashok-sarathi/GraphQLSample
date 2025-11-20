@@ -20,6 +20,7 @@ namespace GraphQLSample
             builder.Services
                 .AddGraphQLServer()
                 .AddQueryType<ContactQuery>()
+                .AddMutationType<ContactMutation>()
                 .AddFiltering()
                 .AddSorting();
 
